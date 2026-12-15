@@ -70,6 +70,7 @@ en:
         financekit: Sync (some) FinanceKit accounts through the Sure iOS app.
         akahu: Sync New Zealand financial institutions via Akahu.
         simplefin: Connect US bank accounts via the open SimpleFIN protocol.
+        suresync: Sync supported export files from any bank through your self-hosted Sure Sync server, no bank API or login required.
         lunchflow: Connect 20k+ banks from 40+ countries (UK, EU, USA and more!)
         redbark: Sync Australian bank accounts via Redbark open banking.
         up: Sync Australian Up bank accounts with a personal access token.
@@ -271,6 +272,13 @@ en:
         setup_token_label: "Setup Token"
         setup_token_placeholder: "Paste SimpleFIN setup token"
         save_and_connect: "Save and connect"
+      suresync_panel:
+        step_1_html: "Set up your self-hosted server using %{link}."
+        step_2: "Generate a SimpleFIN setup token from your Sure Sync server."
+        step_3: "Paste the token below, connect, then link your accounts."
+        setup_token_label: Setup token
+        setup_token_placeholder: Paste the Sure Sync setup token
+        setup_token_placeholder_update: Paste a new Sure Sync setup token
       plaid_panel:
         step_1_html: "Open the %{link} and copy your Client ID and Secret Key."
         step_2: "Pick an environment. Use sandbox for testing and production for real accounts."

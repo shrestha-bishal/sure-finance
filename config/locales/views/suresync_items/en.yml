@@ -1,0 +1,178 @@
+---
+en:
+  suresync_items:
+    default_connection_name: Sure Sync Connection
+    errors:
+      unexpected_error: An unexpected error occurred. Please try again later.
+    provider_connection:
+      default_description: Connect to your self-hosted Sure Sync server
+      description: "Connect using %{name}"
+    create:
+      blank_token: Enter a Sure Sync setup token.
+      failed: Sure Sync could not be connected. Check the setup token and server, then try again.
+      success: Sure Sync connection created successfully.
+    update:
+      success: Sure Sync connection updated successfully.
+      failed: Sure Sync could not be updated. Check the setup token and server, then try again.
+    provider_panel:
+      add_connection: Add connection
+      connection_name_label: Connection name
+      connection_name_placeholder: Home server
+      update_connection: Update connection
+      save_and_connect: Save and connect
+      sync: Sync now
+      disconnect: Disconnect
+      disconnect_label: Disconnect %{name}
+      disconnect_confirm: "Are you sure you want to disconnect %{name}?"
+      setup_accounts: Set up accounts
+    syncer:
+      importing_accounts: Importing accounts from Sure Sync...
+      checking_account_configuration: Checking account configuration...
+      processing_transactions: Processing transactions...
+      calculating_balances: Calculating balances...
+      accounts_need_setup:
+        one: "%{count} account needs setup..."
+        other: "%{count} accounts need setup..."
+      account_processing_failed:
+        one: "%{count} Sure Sync account failed while processing."
+        other: "%{count} Sure Sync accounts failed while processing."
+      account_sync_failed:
+        one: "%{count} Sure Sync account sync could not be scheduled."
+        other: "%{count} Sure Sync account syncs could not be scheduled."
+      balances_failed: "Accounts whose balance could not be refreshed: %{count}"
+      accounts_failed:
+        one: "%{count} Sure Sync account failed to import."
+        other: "%{count} Sure Sync accounts failed to import."
+      transactions_failed:
+        one: "%{count} Sure Sync transaction fetch failed."
+        other: "%{count} Sure Sync transaction fetches failed."
+      import_failed: Sure Sync import failed.
+      import_failed_with_error: "Sure Sync import failed: %{error}"
+      credentials_invalid: Sure Sync could not access the server. Check your setup token and server.
+      failed: Sure Sync sync failed. Please try again or contact support.
+    suresync_item:
+      delete: Delete connection
+      deletion_in_progress: deletion in progress...
+      error: Error
+      no_accounts_title: No accounts
+      no_accounts_description: This connection has no linked accounts yet.
+      setup_action: Set Up New Accounts
+      setup_description: "%{linked} of %{total} accounts linked. Choose account types for newly imported Sure Sync accounts."
+      setup_needed: New accounts ready to set up
+      syncing: Syncing...
+      status: "Synced %{timestamp} ago"
+      status_never: Never synced
+      status_with_summary: "Last synced %{timestamp} ago • %{summary}"
+      sync_status:
+        no_accounts: No accounts found
+        synced:
+          one: "%{count} account synced"
+          other: "%{count} accounts synced"
+        partial_setup: "%{linked} linked, %{unlinked} need setup"
+      institutions_count:
+        one: "%{count} institution"
+        other: "%{count} institutions"
+    select_accounts:
+      title: Select Sure Sync Accounts
+      description: Select the accounts you want to link to your %{product_name} account.
+      no_accounts_found: No accounts found. Check your Sure Sync server.
+      no_api_token: Sure Sync connection is not configured.
+      no_credentials_configured: Connect Sure Sync before linking accounts.
+      select_connection: Choose a Sure Sync connection in Bank Sync settings.
+      unexpected_error: An unexpected error occurred. Please try again later.
+      no_name_placeholder: "(No name)"
+      configure_name_in_suresync: Configure an account name in Sure Sync before importing it.
+      accounts_selected: accounts selected
+      cancel: Cancel
+      link_accounts: Link selected accounts
+      api_error: "Sure Sync error: %{message}"
+    select_existing_account:
+      title: "Link %{account_name} with Sure Sync"
+      description: Select a Sure Sync account to link with this account. Transactions will be synced automatically.
+      no_accounts_found: No Sure Sync accounts found.
+      no_api_token: Sure Sync connection is not configured.
+      no_credentials_configured: Connect Sure Sync before linking accounts.
+      select_connection: Choose a Sure Sync connection in Bank Sync settings.
+      unexpected_error: An unexpected error occurred. Please try again later.
+      no_name_placeholder: "(No name)"
+      configure_name_in_suresync: Configure an account name in Sure Sync before importing it.
+      cancel: Cancel
+      link_account: Link account
+      account_already_linked: This account is already linked to a provider
+      all_accounts_already_linked: All Sure Sync accounts are already linked
+      no_account_specified: No account specified
+      api_error: "Sure Sync error: %{message}"
+    link_accounts:
+      no_accounts_selected: Please select at least one account
+      invalid_account_type: Unsupported Sure Sync account type
+      select_connection: Choose a Sure Sync connection before linking accounts.
+      no_api_token: Sure Sync connection is not configured.
+      api_error: "Sure Sync error: %{message}"
+      success:
+        one: "Successfully linked %{count} account"
+        other: "Successfully linked %{count} accounts"
+    link_existing_account:
+      missing_parameters: Missing required parameters
+      account_already_linked: This account is already linked to a provider
+      provider_account_not_found: Sure Sync account not found
+      provider_account_already_linked: This Sure Sync account is already linked to another account
+      invalid_account_name: Cannot link an account with a blank name
+      select_connection: Choose a Sure Sync connection before linking accounts.
+      no_api_token: Sure Sync connection is not configured.
+      api_error: "Sure Sync error: %{message}"
+      success: "Successfully linked %{account_name} with Sure Sync"
+    setup_accounts:
+      page_title: Set Up Sure Sync Accounts
+      title: Set Up Your Sure Sync Accounts
+      subtitle: Choose the correct account types for your imported accounts
+      account_type_label: "Account Type:"
+      all_accounts_linked: All your Sure Sync accounts have already been set up.
+      no_accounts_to_setup: No Accounts to Set Up
+      fetch_failed: Failed to Fetch Accounts
+      no_api_token: Sure Sync connection is not configured.
+      api_error: "Sure Sync error: %{message}"
+      choose_account_type: "Choose the correct account type for each Sure Sync account:"
+      create_accounts: Create Accounts
+      creating_accounts: Creating Accounts...
+      cancel: Cancel
+      account_types:
+        skip: Skip this account
+        depository: Checking or Savings Account
+        credit_card: Credit Card
+        loan: Loan or Mortgage
+        other_asset: Other Asset
+      subtype_labels:
+        depository: "Account Subtype:"
+        credit_card: ""
+        loan: "Loan Type:"
+        other_asset: ""
+      subtype_messages:
+        credit_card: Credit cards will be set up as credit card accounts.
+        other_asset: No additional options needed for Other Assets.
+      subtypes:
+        depository:
+          checking: Checking
+          savings: Savings
+          hsa: Health Savings Account
+          cd: Certificate of Deposit
+          money_market: Money Market
+        loan:
+          mortgage: Mortgage
+          student: Student Loan
+          auto: Auto Loan
+          other: Other Loan
+    complete_account_setup:
+      all_skipped: "All accounts were skipped. No accounts were created."
+      creation_failed: "Failed to create accounts: %{error}"
+      creation_failed_count: "Failed to create %{count} account(s)."
+      no_accounts: "No accounts to set up."
+      partial_skipped: "Created %{created_count} account(s), skipped %{skipped_count}."
+      partial_success: "Created %{created_count} account(s), but %{failed_count} failed."
+      success:
+        one: "%{count} account created."
+        other: "%{count} accounts created."
+      unexpected_error: An unexpected error occurred. Please try again later.
+    subtype_select:
+      placeholder:
+        subtype: Select subtype
+        type: Select type
