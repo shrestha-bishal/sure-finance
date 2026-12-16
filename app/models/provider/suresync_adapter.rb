@@ -6,7 +6,7 @@ class Provider::SuresyncAdapter < Provider::Base
 
   Provider::Factory.register("SuresyncAccount", self)
   declares_connection key: "suresync", name: "Sure Sync", panel: true,
-                      metadata: { region: "Global", kinds: %w[Bank], maturity: :beta, logo_asset: "providers/suresync.png", logo_text: "SS" },
+                      metadata: { region: "Global", kinds: %w[Bank], maturity: :beta, logo_text: "SS" },
                       lists: { settings_page: ->(items) { items.with_credentials.ordered.select(:id) } }
 
   def self.supported_account_types
